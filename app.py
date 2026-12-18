@@ -2,7 +2,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-# Student information (Changed outer {} to [] to make it a list)
+
 students = [
     {"id": 1, "name": "Ravi", "branch": "CSE"},
     {"id": 2, "name": "Sita", "branch": "ECE"},
